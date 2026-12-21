@@ -1,0 +1,20 @@
+{
+  "name": "supplier-sql-app",
+  "version": "1.0.0",
+  "description": "Production-ready REST API (Node.js, Express, MySQL) to insert nested supplier JSON into 4 normalized tables atomically.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["nodejs", "express", "mysql2", "rest-api", "transaction"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

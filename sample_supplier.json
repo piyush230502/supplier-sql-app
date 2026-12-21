@@ -1,0 +1,81 @@
+{
+    "_id" : ObjectId("6b25fed59f017a4636ab28b6"),
+    "SID" : NumberInt(14), // ignore
+    "Name" : "tr", // name
+    "CustomName" : "rr", //sname
+    "Id" : "rrr", //id
+    "Code" : "rrr", //code
+    "Type" : NumberInt(1), //accounttype
+    "CompanyRegistrationNumber" : NumberInt( 2), //dont know
+    "GSTRegistrationNumber" : "rr",  //dont know
+    "Remarks" : "rr", //dont know
+    "IsTaxRegistered" : true, //dont know
+    "IsParentCompany" : true, //dont know
+    "IsGSTRegistered" : true, //dont know
+    "IsSuppression" : true, //dont know
+    "AddressInfo" : {  // 
+        "Address1" : {
+            "Address" : "rr",  //add 1
+            "City" : "rr",     //dont know
+            "Country" : {      // country
+                "_id" : "679cc3c0a33367cd319d6d68",
+                "SID" : NumberInt(1),
+                "Description" : "India"
+            },
+            "PostalCode" : NumberInt(11)   //postcode
+        },
+        "Address2" : {   // add 2
+            "Address" : "rrrr",
+            "City" : "rrr",
+            "Country" : {
+                "_id" : "696518073de9062c23124761",
+                "SID" : NumberInt(2),  //ignore
+                "Description" : "Italy"   
+            },
+            "PostalCode" : NumberInt(11)
+        }
+    },
+    "ContactDetails" : [
+        {
+            "Name" : "1",  // name
+            "Department" : "11",
+            "Designation" : "11",
+            "Phone" : "11",
+            "Fax" : "11",
+            "Mobile" : "11",
+            "Email" : "111",
+            "Address" : "Address1"
+        },
+        {
+            "Name" : "g",
+            "Department" : "",
+            "Designation" : "",
+            "Phone" : "",
+            "Fax" : "",
+            "Mobile" : "",
+            "Email" : "",
+            "Address" : ""
+        }
+    ],
+    "GSTTypes" : [
+        {
+            "RegNumber" : "hhh",
+            "Code" : "hhhh",
+            "Type" : "22",
+            "GSTPercentage" : NumberInt(22),
+            "ValidFrom" : 1796169600000.0,
+            "ValidTo" : 1797984000000.0
+        }
+    ],
+    "addOn" : 1797652181001.0,
+    "addBy" : {
+        "_id" : "637ca07c873dbe3accdc9cef",
+        "name" : "Admin"
+    },
+    "CSID" : "00014",
+    "modBy" : {
+        "_id" : "637ca07c873dbe3accdc9cef",
+        "name" : "Admin"
+    },
+    "modOn" : 1797669807367.0
+}

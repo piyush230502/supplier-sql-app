@@ -1,0 +1,92 @@
+{
+    "data": {
+        "supplier": {
+            "_id": "6b28b51d167a61bc50a1b1c9",
+            "SID": 1,
+            "Name": "First Supplier",
+            "CustomName": "First Supplier HH",
+            "Id": "1234",
+            "Code": "LEGO",
+            "Type": 2,
+            "CompanyRegistrationNumber": 986,
+            "GSTRegistrationNumber": "CS98076",
+            "Remarks": "Comment",
+            "IsTaxRegistered": false,
+            "IsParentCompany": false,
+            "IsGSTRegistered": false,
+            "IsSuppression": false,
+            "AddressInfo": {
+                "Address1": {
+                    "Address": "D9/108",
+                    "City": "Delhi",
+                    "Country": {
+                        "_id": "6b28b47a167a61bc50a1b1c4",
+                        "SID": 1,
+                        "Description": "India"
+                    },
+                    "PostalCode": 110014
+                },
+                "Address2": {
+                    "Address": "X8/108",
+                    "City": "Delhi",
+                    "Country": {
+                        "_id": "6b28b47a167a61bc50a1b1c4",
+                        "SID": 1,
+                        "Description": "India"
+                    },
+                    "PostalCode": 110011
+                }
+            },
+            "ContactDetails": [
+                {
+                    "Name": "John",
+                    "Department": "Tech",
+                    "Designation": "SDE",
+                    "Phone": "1234123455",
+                    "Fax": "",
+                    "Mobile": "",
+                    "Email": "Test@gmail.com",
+                    "Address": 1
+                },
+                {
+                    "Name": "Jack",
+                    "Department": "Tech",
+                    "Designation": "SDE",
+                    "Phone": "1234567890",
+                    "Fax": "",
+                    "Mobile": "",
+                    "Email": "Test2@gmail.com",
+                    "Address": 2
+                }
+            ],
+            "GSTTypes": [
+                {
+                    "RegNumber": "1",
+                    "Code": "T",
+                    "Type": "VAT",
+                    "GSTPercentage": 18,
+                    "ValidFrom": 1796083200000.0,
+                    "ValidTo": 1801353600000.0
+                }
+            ],
+            "addOn": 1797829917726.0,
+            "addBy": {
+                "_id": "637ca07c873dbe3accdc9cef",
+                "name": "Admin"
+            },
+            "CSID": "00001"
+        },
+        "channels": [
+            {
+                "_id": "65cc658b305ae1311f8bb70d",
+                "SID": 1,
+                "FullChannelName": "Rotana"  //smpcode
+            },
+            {
+                "_id": "6864e6ba23c7c8f68c164859",
+                "SID": 2,
+                "FullChannelName": "Cinema KSA"
+            }
+        ]
+    }
+}
